@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/alison-alves-636b38234/"><img src="assets/linkedin.svg" alt="LinkedIn" height="46"></a>
-<a href="https://www.instagram.com/alves.4lii/"><img src="assets/instagram.svg" alt="Instagram" height="46"></a>
+<a href="https://www.instagram.com/alves_4lii/"><img src="assets/instagram.svg" alt="Instagram" height="46"></a>
 </p>
 
 ## Quem sou eu
