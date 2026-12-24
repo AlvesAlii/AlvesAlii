@@ -1,0 +1,37 @@
+name: Cobrinha das contribuições
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # todo dia, às 3h17 de Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/cobrinha.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  desenhar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Desenhar a cobrinha
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cobrinha-escuro.svg?color_snake=#FFD59A&color_dots=#1F1147,#4C1D95,#7C3AED,#B388FF,#F08BFF
+            dist/cobrinha-claro.svg?color_snake=#C026D3&color_dots=#ECE4FF,#D8B4FE,#B388FF,#7C3AED,#4C1D95
+
+      - name: Publicar no ramo "cobrinha"
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b cobrinha
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cobrinha-escuro.svg cobrinha-claro.svg
+          git commit -qm "Cobrinha atualizada"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cobrinha
