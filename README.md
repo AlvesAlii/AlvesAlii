@@ -29,40 +29,19 @@ São mais de 700 testes automatizados. O código é privado, e uso IA (Claude Co
 
 **Linguagens**
 
-<img src="https://img.shields.io/badge/Python-4C1D95?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
-<img src="https://img.shields.io/badge/Java-4C1D95?style=for-the-badge&logo=openjdk&logoColor=FF9D5C" alt="Java">
-<img src="https://img.shields.io/badge/C%23-4C1D95?style=for-the-badge&logo=dotnet&logoColor=D8B4FE" alt="C#">
-<img src="https://img.shields.io/badge/Kotlin-4C1D95?style=for-the-badge&logo=kotlin&logoColor=C084FC" alt="Kotlin">
-<img src="https://img.shields.io/badge/JavaScript-4C1D95?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-<img src="https://img.shields.io/badge/HTML5-4C1D95?style=for-the-badge&logo=html5&logoColor=FF7A59" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-4C1D95?style=for-the-badge&logo=css&logoColor=7DD3FC" alt="CSS3">
-<img src="https://img.shields.io/badge/SQL-4C1D95?style=for-the-badge" alt="SQL">
-<img src="https://img.shields.io/badge/PowerShell-4C1D95?style=for-the-badge" alt="PowerShell">
+<p><img src="https://img.shields.io/badge/Python-4C1D95?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python"> <img src="https://img.shields.io/badge/Java-4C1D95?style=for-the-badge&logo=openjdk&logoColor=FF9D5C" alt="Java"> <img src="https://img.shields.io/badge/C%23-4C1D95?style=for-the-badge&logo=dotnet&logoColor=D8B4FE" alt="C#"> <img src="https://img.shields.io/badge/Kotlin-4C1D95?style=for-the-badge&logo=kotlin&logoColor=C084FC" alt="Kotlin"> <img src="https://img.shields.io/badge/JavaScript-4C1D95?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML5-4C1D95?style=for-the-badge&logo=html5&logoColor=FF7A59" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-4C1D95?style=for-the-badge&logo=css&logoColor=7DD3FC" alt="CSS3"> <img src="https://img.shields.io/badge/SQL-4C1D95?style=for-the-badge" alt="SQL"> <img src="https://img.shields.io/badge/PowerShell-4C1D95?style=for-the-badge" alt="PowerShell"></p>
 
 **Bancos de dados**
 
-<img src="https://img.shields.io/badge/MySQL-5B21B6?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL">
-<img src="https://img.shields.io/badge/PostgreSQL-5B21B6?style=for-the-badge&logo=postgresql&logoColor=BFDBFE" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/SQLite-5B21B6?style=for-the-badge&logo=sqlite&logoColor=A5F3FC" alt="SQLite">
+<p><img src="https://img.shields.io/badge/MySQL-5B21B6?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL"> <img src="https://img.shields.io/badge/PostgreSQL-5B21B6?style=for-the-badge&logo=postgresql&logoColor=BFDBFE" alt="PostgreSQL"> <img src="https://img.shields.io/badge/SQLite-5B21B6?style=for-the-badge&logo=sqlite&logoColor=A5F3FC" alt="SQLite"></p>
 
 **Web, dados e IA**
 
-<img src="https://img.shields.io/badge/FastAPI-6D28D9?style=for-the-badge&logo=fastapi&logoColor=5EEAD4" alt="FastAPI">
-<img src="https://img.shields.io/badge/Flask-6D28D9?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask">
-<img src="https://img.shields.io/badge/Pandas-6D28D9?style=for-the-badge&logo=pandas&logoColor=FFFFFF" alt="Pandas">
-<img src="https://img.shields.io/badge/NumPy-6D28D9?style=for-the-badge&logo=numpy&logoColor=BAE6FD" alt="NumPy">
-<img src="https://img.shields.io/badge/scikit--learn-6D28D9?style=for-the-badge&logo=scikitlearn&logoColor=FDBA74" alt="scikit-learn">
-<img src="https://img.shields.io/badge/Jupyter-6D28D9?style=for-the-badge&logo=jupyter&logoColor=FDBA74" alt="Jupyter">
-<img src="https://img.shields.io/badge/Claude%20Code-6D28D9?style=for-the-badge&logo=claude&logoColor=FDBA74" alt="Claude Code">
+<p><img src="https://img.shields.io/badge/FastAPI-6D28D9?style=for-the-badge&logo=fastapi&logoColor=5EEAD4" alt="FastAPI"> <img src="https://img.shields.io/badge/Flask-6D28D9?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask"> <img src="https://img.shields.io/badge/Pandas-6D28D9?style=for-the-badge&logo=pandas&logoColor=FFFFFF" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-6D28D9?style=for-the-badge&logo=numpy&logoColor=BAE6FD" alt="NumPy"> <img src="https://img.shields.io/badge/scikit--learn-6D28D9?style=for-the-badge&logo=scikitlearn&logoColor=FDBA74" alt="scikit-learn"> <img src="https://img.shields.io/badge/Jupyter-6D28D9?style=for-the-badge&logo=jupyter&logoColor=FDBA74" alt="Jupyter"> <img src="https://img.shields.io/badge/Claude%20Code-6D28D9?style=for-the-badge&logo=claude&logoColor=FDBA74" alt="Claude Code"></p>
 
 **Ferramentas**
 
-<img src="https://img.shields.io/badge/Git-7E22CE?style=for-the-badge&logo=git&logoColor=FDA4AF" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-7E22CE?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub">
-<img src="https://img.shields.io/badge/Docker-7E22CE?style=for-the-badge&logo=docker&logoColor=BAE6FD" alt="Docker">
-<img src="https://img.shields.io/badge/Android-7E22CE?style=for-the-badge&logo=android&logoColor=86EFAC" alt="Android">
-<img src="https://img.shields.io/badge/Apache%20Tomcat-7E22CE?style=for-the-badge&logo=apachetomcat&logoColor=FDE68A" alt="Apache Tomcat">
-<img src="https://img.shields.io/badge/Playwright-7E22CE?style=for-the-badge" alt="Playwright">
+<p><img src="https://img.shields.io/badge/Git-7E22CE?style=for-the-badge&logo=git&logoColor=FDA4AF" alt="Git"> <img src="https://img.shields.io/badge/GitHub-7E22CE?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"> <img src="https://img.shields.io/badge/Docker-7E22CE?style=for-the-badge&logo=docker&logoColor=BAE6FD" alt="Docker"> <img src="https://img.shields.io/badge/Android-7E22CE?style=for-the-badge&logo=android&logoColor=86EFAC" alt="Android"> <img src="https://img.shields.io/badge/Apache%20Tomcat-7E22CE?style=for-the-badge&logo=apachetomcat&logoColor=FDE68A" alt="Apache Tomcat"> <img src="https://img.shields.io/badge/Playwright-7E22CE?style=for-the-badge" alt="Playwright"></p>
 
 <img src="assets/linguagens.svg" alt="Linguagens nos meus projetos, em linhas de código: Python 74,4%, JavaScript 9,0%, HTML e JSP 5,7%, CSS 3,6%, Java 2,8% e outras" width="100%">
 
@@ -70,14 +49,7 @@ São mais de 700 testes automatizados. O código é privado, e uso IA (Claude Co
 
 ## Projetos
 
-<a href="https://github.com/Yasmymlay/TCC-traduz"><img src="assets/traduzedu.svg" alt="TraduzEdu: traduz PDFs de aulas sem mexer no layout" width="49%"></a>
-<a href="https://github.com/AlvesAlii/SummitReferencias"><img src="assets/eleicao-1936.svg" alt="Eleição de 1936: por que a pesquisa errou e como corrigir a previsão" width="49%"></a>
-<a href="https://github.com/AlvesAlii/Realizador-de-Atividades"><img src="assets/vinhos.svg" alt="Classificação de vinhos: três modelos comparados" width="49%"></a>
-<a href="https://github.com/AlvesAlii/Inteligencia-Artificial---UMC"><img src="assets/python-ia.svg" alt="Python e IA: exercícios da faculdade e ciência de dados" width="49%"></a>
-<a href="https://github.com/AlvesAlii/SuperAutomoveis"><img src="assets/superautomoveis.svg" alt="SuperAutomoveis: estoque de uma concessionária na web" width="49%"></a>
-<a href="https://github.com/AlvesAlii/SistemaIngressosJava"><img src="assets/ingressos.svg" alt="Sistema de Ingressos: eventos e valores normal, meia e VIP" width="49%"></a>
-<a href="https://github.com/AlvesAlii/Sistema-de-Gestao-de-Lava-Rapido"><img src="assets/lava-rapido.svg" alt="Lava-rápido: cadastro de clientes, placas e serviços" width="49%"></a>
-<a href="https://github.com/AlvesAlii/CRUD_Java"><img src="assets/crud-java.svg" alt="CRUD em Java: controle de produtos pelo terminal" width="49%"></a>
+<p align="center"><a href="https://github.com/Yasmymlay/TCC-traduz"><img src="assets/traduzedu.svg" alt="TraduzEdu: traduz PDFs de aulas sem mexer no layout" width="49%"></a> <a href="https://github.com/AlvesAlii/SummitReferencias"><img src="assets/eleicao-1936.svg" alt="Eleição de 1936: por que a pesquisa errou e como corrigir a previsão" width="49%"></a> <a href="https://github.com/AlvesAlii/Realizador-de-Atividades"><img src="assets/vinhos.svg" alt="Classificação de vinhos: três modelos comparados" width="49%"></a> <a href="https://github.com/AlvesAlii/Inteligencia-Artificial---UMC"><img src="assets/python-ia.svg" alt="Python e IA: exercícios da faculdade e ciência de dados" width="49%"></a> <a href="https://github.com/AlvesAlii/SuperAutomoveis"><img src="assets/superautomoveis.svg" alt="SuperAutomoveis: estoque de uma concessionária na web" width="49%"></a> <a href="https://github.com/AlvesAlii/SistemaIngressosJava"><img src="assets/ingressos.svg" alt="Sistema de Ingressos: eventos e valores normal, meia e VIP" width="49%"></a> <a href="https://github.com/AlvesAlii/Sistema-de-Gestao-de-Lava-Rapido"><img src="assets/lava-rapido.svg" alt="Lava-rápido: cadastro de clientes, placas e serviços" width="49%"></a> <a href="https://github.com/AlvesAlii/CRUD_Java"><img src="assets/crud-java.svg" alt="CRUD em Java: controle de produtos pelo terminal" width="49%"></a></p>
 
 TraduzEdu e Eleição de 1936 são trabalhos em equipe. O segundo foi apresentado no 4º UMC Summit.
 
