@@ -58,3 +58,8 @@ TraduzEdu e Eleição de 1936 são trabalhos em equipe. O segundo foi apresentad
 <p align="center">
 <img src="https://streak-stats.demolab.com/?user=AlvesAlii&locale=pt_BR&border_radius=14&background=140A2E&border=7C3AED&stroke=3B1A7A&ring=F08BFF&fire=FFD59A&currStreakLabel=F08BFF&currStreakNum=F7F0FF&sideNums=F7F0FF&sideLabels=C9B8F2&dates=8672BF" alt="Contribuições e sequência de dias no GitHub">
 </p>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlvesAlii/AlvesAlii/cobrinha/cobrinha-escuro.svg">
+<img src="https://raw.githubusercontent.com/AlvesAlii/AlvesAlii/cobrinha/cobrinha-claro.svg" alt="Cobrinha percorrendo o meu quadro de contribuições no GitHub" width="100%">
+</picture>
