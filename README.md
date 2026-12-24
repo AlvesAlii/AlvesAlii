@@ -47,11 +47,17 @@ São mais de 700 testes automatizados. O código é privado.
 
 <sub>Medido em dezembro de 2026 nos meus repositórios, públicos e privados. Notebooks e o TraduzEdu ficaram fora da conta.</sub>
 
+## Inteligência artificial e dados
+
+Na disciplina de Inteligência Artificial da UMC, comecei pelos exercícios de Python, NumPy, SciPy, Pandas e Matplotlib e cheguei à criação e comparação de modelos. Explorei e tratei dados, treinei modelos de classificação e regressão com SVM, árvores de decisão, florestas aleatórias e boosting, ajustei hiperparâmetros e testei ferramentas de AutoML. Os temas vão de câncer de mama e risco de diabetes a eficiência energética de edifícios. Os notebooks estão no [repositório da disciplina](https://github.com/AlvesAlii/Inteligencia-Artificial---UMC).
+
+**Destaque: 4º UMC Summit, 2026.** Em equipe, investigamos por que a enquete da revista *The Literary Digest* errou a eleição americana de 1936 e corrigimos a previsão com um modelo de regressão. O erro médio por estado caiu de 18,7 para 3,4 pontos percentuais, e o modelo acertou o vencedor em 47 dos 48 estados, contra 18 da enquete. [Conheça o projeto](https://alvesalii.github.io/SummitReferencias/).
+
 ## Projetos
 
 <p align="center"><a href="https://github.com/Yasmymlay/TCC-traduz"><img src="assets/traduzedu.svg" alt="TraduzEdu: traduz PDFs de aulas sem mexer no layout" width="49%"></a> <a href="https://github.com/AlvesAlii/SummitReferencias"><img src="assets/eleicao-1936.svg" alt="Eleição de 1936: por que a pesquisa errou e como corrigir a previsão" width="49%"></a> <a href="https://github.com/AlvesAlii/Realizador-de-Atividades"><img src="assets/vinhos.svg" alt="Classificação de vinhos: três modelos comparados" width="49%"></a> <a href="https://github.com/AlvesAlii/Inteligencia-Artificial---UMC"><img src="assets/python-ia.svg" alt="Python e IA: exercícios da faculdade e ciência de dados" width="49%"></a> <a href="https://github.com/AlvesAlii/SuperAutomoveis"><img src="assets/superautomoveis.svg" alt="SuperAutomoveis: estoque de uma concessionária na web" width="49%"></a> <a href="https://github.com/AlvesAlii/SistemaIngressosJava"><img src="assets/ingressos.svg" alt="Sistema de Ingressos: eventos e valores normal, meia e VIP" width="49%"></a> <a href="https://github.com/AlvesAlii/Sistema-de-Gestao-de-Lava-Rapido"><img src="assets/lava-rapido.svg" alt="Lava-rápido: cadastro de clientes, placas e serviços" width="49%"></a> <a href="https://github.com/AlvesAlii/CRUD_Java"><img src="assets/crud-java.svg" alt="CRUD em Java: controle de produtos pelo terminal" width="49%"></a></p>
 
-TraduzEdu e Eleição de 1936 são trabalhos em equipe. O segundo foi apresentado no 4º UMC Summit.
+TraduzEdu e Eleição de 1936 são trabalhos em equipe.
 
 ## Atividade no GitHub
 
