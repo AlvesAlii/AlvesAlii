@@ -23,7 +23,7 @@ A GameSwap vende itens digitais em marketplaces internacionais de jogos. Eu cons
 - **Comparação de preços:** encontra o mesmo item em duas lojas e mostra onde há diferença.
 - **Acesso da equipe:** um login para cinco painéis, com três níveis de permissão e registro de ações.
 
-São mais de 700 testes automatizados. O código é privado, e uso IA (Claude Code) no desenvolvimento.
+São mais de 700 testes automatizados. O código é privado.
 
 ## Linguagens e tecnologias
 
