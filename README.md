@@ -7,7 +7,7 @@
 
 ## Quem sou eu
 
-Sou Álison Alves, de São José dos Campos, SP. Estudo Engenharia de Software na Universidade de Mogi das Cruzes (UMC) e trabalho como desenvolvedor na GameSwap.
+Sou Álison Alves, de São José dos Campos, SP. Estudando Engenharia de Software na Universidade de Mogi das Cruzes (UMC) e trabalho como desenvolvedor na GameSwap.
 
 Já programei em Java, C#, Kotlin e JavaScript, e hoje a maior parte do que faço é em Python. Meu trabalho é pegar tarefas repetitivas e transformá-las em sistemas que funcionam sozinhos, com regras claras e testes.
 
