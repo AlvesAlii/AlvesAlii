@@ -17,13 +17,13 @@ A GameSwap vende itens digitais em marketplaces internacionais de jogos. Eu cons
 
 <img src="assets/trabalho.svg" alt="Sistemas que mantenho: preços automáticos, central de pedidos, atendimento com IA, comparação de preços e acesso da equipe" width="100%">
 
-- **Preços automáticos:** robôs que acompanham a concorrência e ajustam os anúncios dentro de regras de margem e preço mínimo.
-- **Central de pedidos:** as vendas de quatro lojas numa tela só, com filtros, histórico e alertas.
-- **Atendimento com IA:** um chatbot em cinco idiomas, que passa os casos delicados para uma pessoa.
-- **Comparação de preços:** encontra o mesmo item em duas lojas e mostra onde há diferença.
-- **Acesso da equipe:** um login para cinco painéis, com três níveis de permissão e registro de ações.
+- **Preços automáticos:** robôs que acompanham a concorrência e ajustam os valor dos anúncios dentro de regras de margem e preço mínimo.
+- **Central de pedidos:** as vendas de varias lojas numa tela só com sistema unificado, com filtros, histórico e alertas sonoros.
+- **Atendimento com IA:** Desenvolvimento de um chatbot em cinco idiomas, que passa os casos delicados para uma pessoa.
+- **Comparação de preços:** encontra o mesmo item em duas lojas e mostra onde há diferença, além de mostrar a diferença de valor, e fazer todo o ajuste de forma automatica de repricing das demais lojas para gerar o máximo de lucro possivel.
+- **Acesso da equipe:** um login unificado para mais de cinco painéis, com três níveis de permissão e registro de ações.
 
-São mais de 700 testes automatizados. O código é privado.
+São mais de 700 testes automatizados para todo o sistema. O código é privado por questões de direitos autorais e políticas da empresa.
 
 ## Linguagens e tecnologias
 
